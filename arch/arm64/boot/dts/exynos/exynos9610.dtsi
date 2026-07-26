@@ -2329,6 +2329,7 @@
 
 		/* PM QoS for INT power domain */
 		ufs-pm-qos-int = <533000>;
+		ufs-pm-qos-fsys0 = <200000>;
 
 		/* DMA coherent callback, should be coupled with 'ufs-sys' */
 		dma-coherent;

@@ -449,7 +449,7 @@ static void exynos_ufs_init_host(struct exynos_ufs *ufs)
 
 	reg = hci_readl(ufs, HCI_AXIDMA_RWDATA_BURST_LEN) &
 					~BURST_LEN(0);
-	hci_writel(ufs, WLU_EN | BURST_LEN(3),
+	hci_writel(ufs, WLU_EN | BURST_LEN(4),
 					HCI_AXIDMA_RWDATA_BURST_LEN);
 
 	/*
