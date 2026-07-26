@@ -27,10 +27,10 @@ do {						\
 		pr_info(x);			\
 } while (0)
 
-#define MIF_UTIL		65
+#define MIF_UTIL		75
 
-#define DEFAULT_QMAX_R		0x12
-#define DEFAULT_QMAX_W		0x3
+#define DEFAULT_QMAX_R		0x20
+#define DEFAULT_QMAX_W		0x8
 #define NO_QMAX			0x0
 
 static int exynos_bts_log;
